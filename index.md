@@ -6,7 +6,7 @@ title: Velix Mail privacy policy
 
 _Last updated: 20 December 2026_
 
-Velix Mail is a mail app for Windows and Linux. This policy covers the desktop app.
+Velix Mail is a mail app for Windows, macOS and Linux. This policy covers the desktop app.
 
 ## What we collect
 
@@ -19,10 +19,13 @@ analytics, no advertising and no tracking of you.
 - **Your mail, accounts, contacts, folders and settings** are stored in a database
   on your computer.
 - **Passwords and sign-in tokens** are kept in your operating system's protected
-  store (Windows Credential Manager, or the keyring on Linux).
+  store (Windows Credential Manager, the Keychain on macOS, or the keyring on
+  Linux).
 
 Uninstalling the app from the Microsoft Store removes the mail it stored on the
-computer. Your mail stays with your mail provider.
+computer. On macOS, moving the app to the Bin leaves its data in
+`~/Library/Application Support/app.velixmail.desktop`; delete that folder to remove
+it. Your mail stays with your mail provider.
 
 ## Who the app talks to
 
